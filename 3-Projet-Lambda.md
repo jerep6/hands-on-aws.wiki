@@ -1,5 +1,6 @@
-Lodash : https://lodash.com/docs/
-AWS SDK : http://docs.aws.amazon.com/AWSJavaScriptSDK/latest/
+Lodash : https://lodash.com/docs/  
+AWS SDK : http://docs.aws.amazon.com/AWSJavaScriptSDK/latest/  
+
 
 **Log du temps d'exécution des fonctions**
 ````
