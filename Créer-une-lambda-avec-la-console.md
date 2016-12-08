@@ -28,5 +28,5 @@ Editez le code dans le navigateur.
 ## A tester
  - Créer un événement personnalisé et afficher sa valeur.
  - Afficher les informations du paramètre *context*
- - setTimout supérieur au timeout de la Lambda
+ - setTimeout supérieur au timeout de la Lambda
  - Aller voir les logs générés par votre Lambda. Monitoring > View logs in CloudWatch
