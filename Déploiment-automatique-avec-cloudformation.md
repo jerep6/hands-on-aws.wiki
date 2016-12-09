@@ -1,3 +1,4 @@
+#Déploiment automatique avec cloudformation
 Le template cloudformation **deploy/handson-lambda.template.json** contient la description de la stack de votre groupe.
  - une lambda
  - une file SQS   
@@ -12,3 +13,7 @@ cd deploy
 npm i
 node deploy-lambda.js
 ````
+
+#Tester sur AWS
+Configurer l'événement avec les données de votre groupe
+![event lambda](https://github.com/jerep6/hands-on-aws/blob/master/images/aws-lambda-event.png)
