@@ -1,14 +1,3 @@
-# Récupérer le projet
-````
-git clone https://github.com/jerep6/hands-on-aws.git
-````
-
-Dans le fichier **common/config.js**, changez la variable *TP_GROUP_NAME* en fonction du nom de votre groupe.  
-Cela servira à :
-- nommer vos stack cloudformation
-- retrouver vos logs
-
-
 ## Upload du fichier sur S3
 Un fichier contenant une liste de 23 POI est disponible dans le repository. Le but sera de le lire avec une lambda. Pour cela nous allons le déposer sur S3 dans le bucket **michelin-hands-on**.
  - Créer un "dossier" pour votre groupe. En réalité, S3 ne dispose pas de notion de dossier. C'est juste une représentation visuelle des éléments du path.
